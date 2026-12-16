@@ -1,0 +1,19 @@
+AI PROMPTS DOCUMENTATION - Karahi Corner
+
+1. Brand identity
+"Act as a branding expert. Suggest a name, a one-line tagline and a colour palette for a family-run Pakistani restaurant in Karachi."
+
+2. Headings and body content
+"Write short section headings and an About Us paragraph (under 50 words) for Karahi Corner. Use a warm tone and simple English."
+
+3. Product descriptions
+"Write menu items for mains, BBQ and desserts: two of each, with a description under 10 words and a realistic price in Pakistani rupees."
+
+4. Contact information
+"Create sample contact details (address, opening hours, phone, email) for a fictional Karachi restaurant. Make them clearly placeholders."
+
+5. Aesthetic design
+"Redesign the Karahi Corner website with a dark plum background, saffron and pink accents, an arch-shaped hero section and rounded menu cards."
+
+6. Functionality
+"Add a mobile navigation menu, a JavaScript menu filter and contact form validation using simple, beginner-friendly code."

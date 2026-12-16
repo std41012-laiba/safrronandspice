@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karahi Corner | Menu and Information</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal CSS -->
+  <style>
+    .hero {
+      max-width: 640px;
+      margin: 40px auto;
+      text-align: center;
+      border: 2px solid #ffb547;
+      border-radius: 320px 320px 24px 24px;
+      background: linear-gradient(180deg, #5b2448, #2a1230);
+      padding: 110px 30px 60px;
+    }
+    @media (max-width: 700px) { .hero { margin: 24px 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">Karahi Corner</a>
+    <button id="navToggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+    <nav id="navMenu">
+      <a href="#about">About</a>
+      <a href="#menu">Food</a>
+      <a href="#info">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Fresh from the karahi to your table</h1>
+      <!-- Inline CSS -->
+      <p style="color: #ff8fa3; font-style: italic;">Home-style Pakistani food, cooked when you order it.</p>
+      <a class="btn" href="#menu">See our food</a>
+    </section>
+
+    <section id="about">
+      <h2>About us</h2>
+      <p>Karahi Corner is a family restaurant in Karachi. We grind our spices every morning, bake naan in a clay tandoor and cook each karahi fresh. Come hungry and bring your family.</p>
+    </section>
+
+    <section id="menu">
+      <h2>Our food</h2>
+      <div class="filters">
+        <button class="filter active" data-type="all">All</button>
+        <button class="filter" data-type="main">Mains</button>
+        <button class="filter" data-type="bbq">BBQ</button>
+        <button class="filter" data-type="sweet">Desserts</button>
+      </div>
+      <ul class="dishes">
+        <li data-type="main"><h3>🍲 Chicken Karahi</h3><p>Tomato, ginger and green chilli. Half kg.</p><span>Rs. 950</span></li>
+        <li data-type="main"><h3>🍛 Beef Biryani</h3><p>Layered rice with tender beef and raita.</p><span>Rs. 450</span></li>
+        <li data-type="bbq"><h3>🍢 Seekh Kebab</h3><p>Four charcoal-grilled kebabs with chutney.</p><span>Rs. 500</span></li>
+        <li data-type="bbq"><h3>🍗 Chicken Tikka</h3><p>Leg piece marinated overnight.</p><span>Rs. 380</span></li>
+        <li data-type="sweet"><h3>🍮 Kheer</h3><p>Slow-cooked rice pudding with cardamom.</p><span>Rs. 200</span></li>
+        <li data-type="sweet"><h3>🍯 Gulab Jamun</h3><p>Two warm pieces in rose syrup.</p><span>Rs. 180</span></li>
+      </ul>
+    </section>
+
+    <section id="info">
+      <h2>Visit us</h2>
+      <p><strong>Address:</strong> 12 Food Street, Karachi (sample address)</p>
+      <p><strong>Hours:</strong> Every day, 12 pm to 12 am</p>
+      <p><strong>Phone:</strong> 0300-0000000</p>
+      <p><strong>Email:</strong> hello@karahicorner.example</p>
+    </section>
+
+    <section id="contact">
+      <h2>Send us a message</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name">
+        <small id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+        <small id="emailError"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <small id="messageError"></small>
+
+        <button type="submit" class="btn">Send message</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Karahi Corner. Designed by Laiba Shah.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
