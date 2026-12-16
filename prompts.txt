@@ -1,19 +1,28 @@
-AI PROMPTS DOCUMENTATION - Karahi Corner
 
-1. Brand identity
-"Act as a branding expert. Suggest a name, a one-line tagline and a colour palette for a family-run Pakistani restaurant in Karachi."
+PROJECT: SAFFRON & SPICE RESTAURANT WEBSITE
 
-2. Headings and body content
-"Write short section headings and an About Us paragraph (under 50 words) for Karahi Corner. Use a warm tone and simple English."
+PROMPT 1: BUSINESS BRAND IDENTITY
 
-3. Product descriptions
-"Write menu items for mains, BBQ and desserts: two of each, with a description under 10 words and a realistic price in Pakistani rupees."
+Act as a professional branding expert. Create a brand identity for a restaurant named Saffron & Spice. The restaurant focuses on delicious food, traditional flavors, fresh ingredients, and a welcoming dining experience. Suggest a brand personality, mission, vision, target audience, and suitable color palette.
 
-4. Contact information
-"Create sample contact details (address, opening hours, phone, email) for a fictional Karachi restaurant. Make them clearly placeholders."
+PROMPT 2: WEBSITE HEADINGS AND CONTENT
 
-5. Aesthetic design
-"Redesign the Karahi Corner website with a dark plum background, saffron and pink accents, an arch-shaped hero section and rounded menu cards."
+Act as a professional website content writer. Generate attractive headings and engaging website content for Saffron & Spice. Include content for Home, About Us, Our Menu, Special Offers, and Contact Us sections. Use friendly, professional, and welcoming language.
 
-6. Functionality
-"Add a mobile navigation menu, a JavaScript menu filter and contact form validation using simple, beginner-friendly code."
+PROMPT 3: FOOD MENU AND DESCRIPTIONS
+
+Act as a restaurant menu specialist. Create a food menu for Saffron & Spice containing popular dishes such as Chicken Biryani, Special Pizza, Grilled Chicken, BBQ Platter, Chocolate Dessert, and Fresh Lemonade. Provide short descriptions and reasonable prices in Pakistani Rupees.
+
+PROMPT 4: SPECIAL OFFERS
+
+Act as a restaurant marketing expert. Create an attractive promotional offer for Saffron & Spice. Include a family meal deal and a 20% weekend discount. Write engaging promotional content that encourages customers to visit the restaurant.
+
+PROMPT 5: CONTACT INFORMATION
+
+Act as a professional website content writer. Generate a contact section for Saffron & Spice, including a restaurant address in Karachi, Pakistan, phone number, email address, and opening hours. Use clear and professional formatting.
+
+PROMPT 6: WEBSITE DESIGN AND DEVELOPMENT
+
+Act as a professional front-end web developer. Create a responsive single-page restaurant website using HTML5, CSS3, and JavaScript. Include navigation, Home, About, Menu, Special Offers, Contact, and Footer sections. Use warm brown, cream, saffron, and golden colors. Add interactive navigation, contact form validation, and responsive styling.
+
+END OF AI PROMPTS

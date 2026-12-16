@@ -1,3 +1,5 @@
+cd C:\Users\Admin\Desktop\safrronandspice
+@'
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { font-family: "Outfit", sans-serif; font-weight: 300; background: #1b0b21; color: #fbeee6; line-height: 1.6; }
@@ -42,3 +44,8 @@ footer { text-align: center; padding: 24px; border-top: 1px solid #5b2448; }
   nav.open { display: flex; flex-direction: column; }
   nav a { margin: 8px 0 0; }
 }
+'@ | Set-Content styles.css -Encoding utf8
+git add -A
+git commit -m "Add stylesheet"
+git push
+git ls-files

@@ -1,56 +1,100 @@
-// Mobile navigation
+
+// Mobile Navigation Toggle
+
 const navToggle = document.getElementById("navToggle");
-const navMenu = document.getElementById("navMenu");
+const navLinks = document.querySelector(".nav-links");
 
-navToggle.addEventListener("click", () => {
-  const isOpen = navMenu.classList.toggle("open");
-  navToggle.setAttribute("aria-expanded", isOpen);
+navToggle.addEventListener("click", function() {
+
+    navLinks.classList.toggle("active");
+
 });
 
-navMenu.addEventListener("click", () => {
-  navMenu.classList.remove("open");
-  navToggle.setAttribute("aria-expanded", "false");
-});
 
-// Menu filter (DOM manipulation)
-const filters = document.querySelectorAll(".filter");
-const dishes = document.querySelectorAll(".dishes li");
+// Close Navigation After Clicking a Link
 
-filters.forEach((button) => {
-  button.addEventListener("click", () => {
-    filters.forEach((b) => b.classList.remove("active"));
-    button.classList.add("active");
-    const type = button.dataset.type;
-    dishes.forEach((dish) => {
-      dish.classList.toggle("hidden", type !== "all" && dish.dataset.type !== type);
+const navigationLinks = document.querySelectorAll(".nav-links a");
+
+navigationLinks.forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
     });
-  });
+
 });
 
-// Contact form validation
-const form = document.getElementById("contactForm");
 
-function showError(id, message) {
-  document.getElementById(id).textContent = message;
-  return message === "";
-}
+// Contact Form Validation
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  const name = document.getElementById("name").value.trim();
-  const email = document.getElementById("email").value.trim();
-  const message = document.getElementById("message").value.trim();
+const contactForm = document.getElementById("contactForm");
 
-  const nameOk = showError("nameError", name.length < 3 ? "Enter at least 3 characters." : "");
-  const emailOk = showError("emailError", /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Enter a valid email address.");
-  const messageOk = showError("messageError", message.length < 10 ? "Write at least 10 characters." : "");
+const formMessage = document.getElementById("formMessage");
 
-  const status = document.getElementById("formStatus");
-  status.textContent = "";
-  if (nameOk && emailOk && messageOk) {
-    status.textContent = "Thank you, " + name + ". Your message passed all checks (demo form, nothing is sent).";
-    form.reset();
-  }
+contactForm.addEventListener("submit", function(event) {
+
+    // Prevent page from refreshing
+    event.preventDefault();
+
+    // Get form values
+    const name = document.getElementById("name").value.trim();
+
+    const email = document.getElementById("email").value.trim();
+
+    const phone = document.getElementById("phone").value.trim();
+
+    const message = document.getElementById("message").value.trim();
+
+
+    // Check empty fields
+    if (name === "" || email === "" || phone === "" || message === "") {
+
+        formMessage.textContent = "Please fill in all fields.";
+
+        formMessage.style.color = "red";
+
+        return;
+
+    }
+
+
+    // Check email format
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+
+        formMessage.textContent = "Please enter a valid email address.";
+
+        formMessage.style.color = "red";
+
+        return;
+
+    }
+
+
+    // Check phone number
+    const phonePattern = /^[0-9+\-\s]{7,15}$/;
+
+    if (!phonePattern.test(phone)) {
+
+        formMessage.textContent = "Please enter a valid phone number.";
+
+        formMessage.style.color = "red";
+
+        return;
+
+    }
+
+
+    // Display success message using DOM manipulation
+    formMessage.textContent = "Thank you, " + name +
+        "! Your message has been received.";
+
+    formMessage.style.color = "green";
+
+
+    // Clear form fields
+    contactForm.reset();
+
 });
-
-document.getElementById("year").textContent = new Date().getFullYear();
