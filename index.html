@@ -1,38 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Saffron & Spice | Home</title>
+    <title>Saffron &amp; Spice | Restaurant</title>
 
-    <!-- External CSS -->
+    <!-- External CSS (file must be named styles.css, in the same folder as this HTML) -->
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Internal CSS: Page-specific styling -->
+    <!-- Internal CSS -->
     <style>
         .hero {
-            min-height: 450px;
+            background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80")
+                center/cover;
+            min-height: 500px;
             display: flex;
-            align-items: center;
             justify-content: center;
+            align-items: center;
             text-align: center;
-            background: linear-gradient(
-                rgba(0,0,0,0.55),
-                rgba(0,0,0,0.55)
-            ), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4')
-            center/cover;
             color: white;
         }
 
         .hero-content {
-            max-width: 700px;
-            padding: 30px;
+            max-width: 750px;
+            padding: 25px;
         }
 
         .hero h1 {
-            font-size: 48px;
+            font-size: 55px;
             margin-bottom: 15px;
         }
 
@@ -41,128 +38,73 @@
             line-height: 1.7;
         }
 
-        .welcome-section {
+        .welcome {
             text-align: center;
-            padding: 55px 20px;
+            padding: 65px 10%;
         }
 
-        .welcome-section h2 {
-            color: #9c5728;
+        .welcome h2 {
+            color: #a45b28;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        .footer-links a:hover {
+            color: #e8aa55;
         }
     </style>
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- Header and Navigation -->
     <header>
         <nav class="navbar">
-            <h2 class="logo">Saffron <span>& Spice</span></h2>
 
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact</a></li>
+            <div class="logo">
+                Saffron <span>&amp; Spice</span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Special Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <button class="nav-toggle" id="navToggle"
+                aria-label="Toggle navigation">&#9776;</button>
+
         </nav>
     </header>
 
     <main>
 
-        <!-- Hero Section -->
-        <section class="hero">
+        <!-- Home Section -->
+        <section class="hero" id="home">
+
             <div class="hero-content">
-                <h1>Welcome to Saffron & Spice</h1>
+
+                <h1>Welcome to Saffron &amp; Spice</h1>
 
                 <p>
-                    Experience the perfect blend of traditional flavors
-                    and modern dining. Fresh ingredients, delicious food,
-                    and unforgettable moments await you.
+                    Discover the taste of delicious food made with love,
+                    fresh ingredients, and authentic spices.
+                    Every meal is a special experience!
                 </p>
 
-                <a href="menu.html" class="btn">Explore Our Menu</a>
-            </div>
-        </section>
-
-        <!-- Welcome Section -->
-        <section class="welcome-section">
-            <h2>Where Every Meal Tells a Story</h2>
-
-            <p>
-                At Saffron & Spice, we believe great food brings people
-                together. From delicious starters to flavorful main
-                courses, every dish is prepared with care and passion.
-            </p>
-        </section>
-
-        <!-- Popular Dishes -->
-        <section class="popular-section">
-            <h2>Our Popular Dishes</h2>
-
-            <div class="dish-container">
-
-                <div class="dish-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1565557623262-b51c2513a641"
-                        alt="Delicious chicken biryani"
-                    >
-                    <h3>Chicken Biryani</h3>
-                    <p>Fragrant rice cooked with spices and tender chicken.</p>
-                    <h4>Rs. 650</h4>
-                </div>
-
-                <div class="dish-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
-                        alt="Freshly baked pizza"
-                    >
-                    <h3>Special Pizza</h3>
-                    <p>A delicious pizza topped with cheese and fresh toppings.</p>
-                    <h4>Rs. 1,200</h4>
-                </div>
-
-                <div class="dish-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1544025162-d76694265947"
-                        alt="Grilled chicken"
-                    >
-                    <h3>Grilled Chicken</h3>
-                    <p>Juicy grilled chicken served with flavorful seasoning.</p>
-                    <h4>Rs. 950</h4>
-                </div>
+                <a href="#menu" class="btn">Explore Our Menu</a>
 
             </div>
+
         </section>
 
-        <!-- Restaurant Information -->
-        <section class="info-section">
-            <h2>Visit Us Today!</h2>
+        <!-- About Section -->
+        <section class="welcome" id="about">
 
-            <p>
-                Enjoy a warm atmosphere, friendly service, and delicious
-                meals with your family and friends.
-            </p>
-
-            <!-- Inline CSS demonstration -->
-            <p style="color: #f3c17a; font-weight: bold;">
-                Open Every Day: 12:00 PM – 11:00 PM
-            </p>
-
-            <a href="contact.html" class="btn">Get in Touch</a>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <h3>Saffron & Spice</h3>
-        <p>Good Food. Great Memories.</p>
-        <p>&copy; 2026 Saffron & Spice. All Rights Reserved.</p>
-    </footer>
-
-    <!-- External JavaScript -->
-    <script src="script.js"></script>
-
-</body>
-</html>
+            <h2>About Saffron &amp; Spice</h2>
